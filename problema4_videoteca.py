@@ -17,7 +17,6 @@ def contar_titulos_criterios(catalogo, calificacion_minima, anio_limite):
         anio = pelicula[1]
         calificacion = pelicula[2]
 
-        # Verificamos las dos condiciones simultáneamente
         if calificacion >= calificacion_minima and anio >= anio_limite:
             contador += 1
             titulos_encontrados.append(pelicula)
@@ -36,7 +35,6 @@ def mostrar_catalogo(catalogo):
 
 
 def main():
-    # Matriz con 8 títulos: [Título, Año de lanzamiento, Calificación (1 a 10), Género]
     catalogo_videoteca = [
         ["El viaje de Chihiro", 2001, 8.6, "Animación / Fantasía"],
         ["Interestelar", 2014, 8.7, "Ciencia ficción"],
@@ -48,7 +46,6 @@ def main():
         ["Intensamente 2", 2024, 7.6, "Animación / Familiar"],
     ]
 
-    # Criterios definidos para evaluar popularidad y actualidad
     calificacion_umbral = 8.2
     anio_limite = 2018
 
